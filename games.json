@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:00:48.838Z",
+  "updatedAt": "2026-12-08T16:41:35.353Z",
   "games": [
     {
       "appid": 371660,
@@ -18,9 +18,9 @@
       ],
       "price": {
         "free": false,
-        "final": "7,49€",
-        "initial": "29,99€",
-        "discount": 75
+        "final": "29,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 74,
       "reviews": null,
@@ -42,9 +42,9 @@
       ],
       "price": {
         "free": false,
-        "final": "5,99€",
-        "initial": "59,99€",
-        "discount": 90
+        "final": "59,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 77,
       "reviews": null,
@@ -68,9 +68,9 @@
       ],
       "price": {
         "free": false,
-        "final": "3,99€",
-        "initial": "19,99€",
-        "discount": 80
+        "final": "19,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 74,
       "reviews": null,
@@ -324,9 +324,9 @@
       ],
       "price": {
         "free": false,
-        "final": "2,79€",
-        "initial": "13,99€",
-        "discount": 80
+        "final": "13,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 87,
       "reviews": null,
@@ -349,9 +349,9 @@
       ],
       "price": {
         "free": false,
-        "final": "5,91€",
-        "initial": "14,79€",
-        "discount": 60
+        "final": "14,79€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 78,
       "reviews": null,
@@ -868,9 +868,9 @@
       ],
       "price": {
         "free": false,
-        "final": "2,99€",
-        "initial": "19,99€",
-        "discount": 85
+        "final": "19,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 91,
       "reviews": null,
@@ -894,9 +894,9 @@
       ],
       "price": {
         "free": false,
-        "final": "4,99€",
-        "initial": "49,99€",
-        "discount": 90
+        "final": "49,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": 82,
       "reviews": null,
@@ -920,9 +920,9 @@
       ],
       "price": {
         "free": false,
-        "final": "4,99€",
-        "initial": "49,99€",
-        "discount": 90
+        "final": "49,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": null,
       "reviews": null,
@@ -947,9 +947,9 @@
       ],
       "price": {
         "free": false,
-        "final": "8,99€",
-        "initial": "59,99€",
-        "discount": 85
+        "final": "59,99€",
+        "initial": null,
+        "discount": 0
       },
       "metacritic": null,
       "reviews": null,
