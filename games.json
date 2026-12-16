@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:26:28.340Z",
+  "updatedAt": "2026-12-16T01:12:23.100Z",
   "games": [
     {
       "appid": 371660,
@@ -376,9 +376,9 @@
       ],
       "price": {
         "free": false,
-        "final": "4,99€",
-        "initial": null,
-        "discount": 0
+        "final": "3,74€",
+        "initial": "4,99€",
+        "discount": 25
       },
       "metacritic": 86,
       "reviews": null,
@@ -790,7 +790,7 @@
       ],
       "price": {
         "free": false,
-        "final": "14,79€",
+        "final": "14,49€",
         "initial": null,
         "discount": 0
       },
